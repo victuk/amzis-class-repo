@@ -1,0 +1,80 @@
+
+      .background-image {
+        background-image: url('./assets/images/hero-image.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 90vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-weight: bold;
+        font-size: 60px;
+      }
+
+form {
+  border: 1px solid black;
+  border-radius: 20px;
+  margin: 100px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+form > div {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+form > div > input,
+form > div > select,
+form > div > textarea {
+  width: 100%;
+  padding: 10px 0;
+  border-radius: 8px;
+}
+
+.submit {
+  border: none;
+  background-color: black;
+  border-radius: 8px;
+  color: white;
+  padding: 10px;
+}
+
+footer {
+  display: flex;
+  gap: 40px;
+  padding: 40px 100px;
+  background-color: black;
+  color: white;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.footer-header {
+  font-weight: bold;
+  font-size: 60px;
+}
+
+footer > div > div > div {
+  font-weight: bold;
+  font-size: 24px;
+}
+
+ul > li > a {
+  text-decoration: none;
+  color: white;
+}
+
+ul {
+  list-style: none;
+}
